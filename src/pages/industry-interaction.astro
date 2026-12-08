@@ -135,7 +135,7 @@ const IndustryInteractionData: IndustryInteractionType[] = [
                   backgroundColor: data.themeColor + "33",
                 }}
               >
-                <img src={data.companyLogo} class="rounded-full w-12" />
+                <img src={data.companyLogo} alt={data.companyName} class="rounded-full w-12 h-12 object-contain bg-white" />
                 <p class=" mb-1 mt-3 ">{data.companyName}</p>
                 <p class="text-slate-600 font-light text-sm">
                   {data.subdescription}
@@ -168,8 +168,9 @@ const IndustryInteractionData: IndustryInteractionType[] = [
                 class={`flex flex-col w-full lg:w-1/2 self-start`}
               >
                 <img
-                  class="rounded-full w-12 mb-4 mt-4"
+                  class="rounded-full w-12 h-12 object-contain bg-white mb-4 mt-4"
                   src={data.companyLogo}
+                  alt={data.companyName}
                 />
                 <p class="text-3xl font-title mb-4">
                   {data.companyName} Industry Interaction

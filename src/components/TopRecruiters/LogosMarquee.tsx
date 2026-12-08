@@ -9,11 +9,9 @@ const LogosMarquee: React.FC<{
       {data.map((d) => (
         <img
           key={d.name}
-          className=" object-fill mx-4 "
+          className="w-32 h-20 object-contain mx-4"
           src={d.imgUrl}
           alt={d.name}
-          width={120}
-          height={120}
         />
       ))}
     </Marquee>
